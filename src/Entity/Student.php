@@ -2,6 +2,14 @@
 declare(strict_types=1);
 namespace App\Entity;
 
+/**
+ * Manage the students information
+ *
+ * This uses encapsulation for students to get and set.
+ *
+ * @author Diaz
+ * @since 2026-05-07
+ */
 class Student{
     private int $id;
     private string $name;

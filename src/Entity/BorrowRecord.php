@@ -2,6 +2,16 @@
 declare(strict_types=1);
 namespace App\Entity;
 
+
+
+   /**
+ * Manages the Borrow Book details
+ *Entity class represents a borrow transaction
+ * This Entity use encapsulation for the borrow book get and set.
+ *
+ * @author Diaz
+ * @since 2026-05-07
+ */
 class BorrowRecord{
     private int $studentId;
     private int $bookId;

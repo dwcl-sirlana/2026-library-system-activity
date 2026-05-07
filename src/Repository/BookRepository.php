@@ -12,8 +12,8 @@ namespace App\Entity;
  * ensuring consistent data access and preventing SQL injection through
  * prepared statements.
  *
- * @author Juan Dela Cruz
- * @since 2026-05-04
+ * @author Diaz
+ * @since 2026-05-07
  */
 
 use DateTime;
